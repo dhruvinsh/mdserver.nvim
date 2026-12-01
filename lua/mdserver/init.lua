@@ -156,12 +156,17 @@ end
 
 --- Point the browser at the current document buffer, or the project page.
 ---@param s mdserver.State
-local function show(s)
+---@param warning? string shown with the URL, as a warning
+local function show(s, warning)
   local url = s.url .. "/" .. Http.encode_path(buffer_path(0) or "")
   if Config.options.open_browser then
     open_url(url)
   end
-  notify(url)
+  if warning then
+    notify(url .. "\n" .. warning, vim.log.levels.WARN)
+  else
+    notify(url)
+  end
 end
 
 --- Open the browser on the current document buffer, starting the server if needed.
@@ -226,10 +231,12 @@ function M.start(root, opts)
   state = s
   state.current = buffer_path(0)
   create_autocmds()
+  local warning
   if not Http.is_loopback(host) then
-    notify(("listening on %s: %s is reachable from the network"):format(host, root), vim.log.levels.WARN)
+    local address = host:find(":") and "[" .. host .. "]" or host
+    warning = ("listening on %s:%d, %s is reachable from the network"):format(address, server:getsockname().port, root)
   end
-  show(s)
+  show(s, warning)
 end
 
 ---@param opts? { silent?: boolean }
@@ -252,11 +259,17 @@ function M.stop(opts)
   end
 end
 
-function M.toggle()
-  if state then
+--- Stop the server if it is bound to the configured host (0.0.0.0 with `opts.global`), else
+--- start it there, as `open()`. A server bound to the other host is restarted on this one.
+---@param opts? { global?: boolean }
+function M.toggle(opts)
+  local host = opts and opts.global and "0.0.0.0" or Config.options.host
+  if state and state.host == host then
     M.stop()
+  elseif state then
+    M.open(opts)
   else
-    M.start()
+    M.start(nil, { host = host })
   end
 end
 

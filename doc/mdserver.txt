@@ -48,7 +48,9 @@ The bang can follow the command or the action: `:MdServer! open` and
                   (see `root_markers`). Restarts when serving another root,
                   keeping the host of the running server.
   stop            Stop the server.
-  toggle          Start or stop.
+  toggle[!]       Start or stop the server on the configured `host`, with !
+                  on 0.0.0.0. A server on the other host is restarted on
+                  this one.
   open[!]         Open the browser on the current markdown buffer. Binds
                   the configured `host`, with ! 0.0.0.0 so the server is
                   reachable from another machine. Restarts the server on the
@@ -89,7 +91,9 @@ require("mdserver").start({root}, {opts})                  *mdserver.start()*
     running server, else the configured `host`
 require("mdserver").stop({opts})                            *mdserver.stop()*
     {opts}: `{ silent = boolean }`
-require("mdserver").toggle()                              *mdserver.toggle()*
+require("mdserver").toggle({opts})                        *mdserver.toggle()*
+    {opts}: `{ global = boolean }` toggle the server on 0.0.0.0 instead of
+    the configured `host`
 require("mdserver").open({opts})                            *mdserver.open()*
     {opts}: `{ global = boolean }` bind to 0.0.0.0 instead of the
     configured `host`

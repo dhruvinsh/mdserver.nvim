@@ -126,7 +126,7 @@ above and reload the page.
 | `:MdServer`               | start, or open the browser on the current buffer               |
 | `:MdServer start [root]`  | serve `root` (default: project root of the current buffer)     |
 | `:MdServer stop`          | stop the server                                                |
-| `:MdServer toggle`        | start / stop                                                   |
+| `:MdServer toggle[!]`     | start / stop; `!` on `0.0.0.0` (the network)                   |
 | `:MdServer open[!]`       | open the browser; `!` serves on `0.0.0.0` (the network)        |
 | `:MdServer status`        | URL, root, connected tabs                                      |
 | `:MdServer install[!]`    | install the browser libraries (`!` downloads again)            |

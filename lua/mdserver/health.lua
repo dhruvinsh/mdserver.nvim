@@ -49,7 +49,7 @@ function M.check()
   end
   local host = mdserver.host() or require("mdserver.config").options.host
   if not require("mdserver.http").is_loopback(host) then
-    health.warn(("listening on %s: the project files are reachable from the network"):format(host))
+    health.warn(("bound to %s, the project files are reachable from the network"):format(host))
   end
 end
 

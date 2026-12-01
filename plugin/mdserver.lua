@@ -12,8 +12,8 @@ local actions = {
   stop = function()
     require("mdserver").stop()
   end,
-  toggle = function()
-    require("mdserver").toggle()
+  toggle = function(_, bang)
+    require("mdserver").toggle({ global = bang })
   end,
   open = function(_, bang)
     require("mdserver").open({ global = bang })
@@ -50,5 +50,5 @@ end, {
       return vim.startswith(name, arg)
     end, vim.tbl_keys(actions))
   end,
-  desc = "mdserver: start [root] | stop | toggle | open[!] | status | install[!]",
+  desc = "mdserver: start [root] | stop | toggle[!] | open[!] | status | install[!]",
 })
