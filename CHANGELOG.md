@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.1.0](https://github.com/dhruvinsh/mdserver.nvim/compare/mdserver.nvim-v2.0.0...mdserver.nvim-v2.1.0) (2026-12-01)
+
+
+### Features
+
+* **server:** add toggle! to start and stop the server on the network ([4871e3d](https://github.com/dhruvinsh/mdserver.nvim/commit/4871e3d85bea353312a5f27f77dac10f6e5cbecd))
+
+
+### Bug Fixes
+
+* **deps:** update vendored browser libraries ([#9](https://github.com/dhruvinsh/mdserver.nvim/issues/9)) ([44326d4](https://github.com/dhruvinsh/mdserver.nvim/commit/44326d44a0d1db63ef7da914634c281eef3614e0))
+
 ## [2.0.0](https://github.com/dhruvinsh/mdserver.nvim/compare/mdserver.nvim-v1.3.0...mdserver.nvim-v2.0.0) (2026-11-18)
 
 
