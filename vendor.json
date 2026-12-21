@@ -5,36 +5,36 @@
       "name": "marked.umd.js",
       "package": "marked",
       "path": "lib/marked.umd.js",
-      "sha256": "ab94b9fb8f0be18b3f0e3e25982653014149e36edde6a16367e327f10e273bdc",
-      "version": "18.4.0"
+      "sha256": "ea991c98719f156fce04f95081916679f274f1e5c54ae37f33df69daf162b70e",
+      "version": "18.4.2"
     },
     {
       "name": "highlight.min.js",
       "package": "@highlightjs/cdn-assets",
       "path": "highlight.min.js",
-      "sha256": "8ab71eb09c51f501e5e25157d9cff100e46cc29bcbfc744d0b746d451fca7f53",
-      "version": "11.12.0"
+      "sha256": "06304a5de1d3fa5b5d4029e6036b083d061e9f023f27e1ee9cc03a504fa92aba",
+      "version": "11.13.0"
     },
     {
       "name": "hljs-github.min.css",
       "package": "@highlightjs/cdn-assets",
       "path": "styles/github.min.css",
       "sha256": "3a9a5def8b9c311e5ae43abde85c63133185eed4f0d9f67fea4b00a8308cf066",
-      "version": "11.12.0"
+      "version": "11.13.0"
     },
     {
       "name": "hljs-github-dark.min.css",
       "package": "@highlightjs/cdn-assets",
       "path": "styles/github-dark.min.css",
       "sha256": "9f208d022102b1d0c7aebfecd8e42ca7997d5de636649d2b31ea63093d809019",
-      "version": "11.12.0"
+      "version": "11.13.0"
     },
     {
       "name": "mermaid.min.js",
       "package": "mermaid",
       "path": "dist/mermaid.min.js",
-      "sha256": "9b5293fd4b93ee841010d1089147c585d2a29a7f9605070d2a0d8d3c32f90820",
-      "version": "12.4.1"
+      "sha256": "bf855332d909c8a5ec994c173e012110dea009ff1fc5d562cd736a76d4971bc5",
+      "version": "13.0.0"
     }
   ]
 }
