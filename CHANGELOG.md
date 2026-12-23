@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.2](https://github.com/dhruvinsh/mdserver.nvim/compare/mdserver.nvim-v2.1.1...mdserver.nvim-v2.1.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update vendored browser libraries ([#13](https://github.com/dhruvinsh/mdserver.nvim/issues/13)) ([0213c51](https://github.com/dhruvinsh/mdserver.nvim/commit/0213c51d020a6360c5f79fc135d5fd4ea4304412))
+
 ## [2.1.1](https://github.com/dhruvinsh/mdserver.nvim/compare/mdserver.nvim-v2.1.0...mdserver.nvim-v2.1.1) (2026-12-08)
 
 
