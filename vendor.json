@@ -5,8 +5,8 @@
       "name": "marked.umd.js",
       "package": "marked",
       "path": "lib/marked.umd.js",
-      "sha256": "ea991c98719f156fce04f95081916679f274f1e5c54ae37f33df69daf162b70e",
-      "version": "18.4.2"
+      "sha256": "0ed2fd79984286a663bb6e8f0b049bf0b2013cbc1a8c577c00e219d60903571c",
+      "version": "18.4.4"
     },
     {
       "name": "highlight.min.js",
